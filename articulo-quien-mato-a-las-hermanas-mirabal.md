@@ -1,8 +1,10 @@
 ---
-titulo: "¿Quién mató a las hermanas Mirabal? Los asesinos, el juicio y la impunidad"
+titulo: "Hermanas Mirabal: así fueron sus últimas horas (25 de noviembre de 1960)"
 slug: quien-mato-a-las-hermanas-mirabal
-descripcion: "Quiénes mataron a Patria, Minerva y María Teresa Mirabal y a Rufino de la Cruz el 25 de noviembre de 1960, qué se supo en el juicio de 1962 y por qué ninguno de los condenados cumplió su pena."
+descripcion: "El último día de Patria, Minerva y María Teresa Mirabal: el viaje a Puerto Plata, la emboscada, quiénes las mataron, el juicio de 1962 y lo que sigue en duda."
 fecha: 2026-11-25
+actualizado: 2026-11-28
+historia: 2
 categoria: República Dominicana
 video: YlsDPD8PfoI
 palabras: [Trujillo, República Dominicana, dictadura, Mirabal]
@@ -31,6 +33,12 @@ Pero ¿quiénes fueron exactamente los hombres que las mataron? ¿Y qué pasó c
 Las Mirabal eran hijas de una familia acomodada de Ojo de Agua, en Salcedo. Minerva, la más conocida, había estudiado Derecho y se había enfrentado a Trujillo desde joven. Junto a su marido, Manuel Aurelio Tavárez Justo, fue una de las fundadoras del Movimiento Revolucionario 14 de Junio, la red clandestina que en 1960 intentaba organizar la resistencia contra la dictadura. Sus hermanas Patria y María Teresa también participaron. En la clandestinidad las llamaban "las Mariposas".
 
 En enero de 1960 el SIM desarticuló el movimiento. Cientos de personas fueron detenidas y torturadas, entre ellas los maridos de las tres hermanas. Minerva y María Teresa también pasaron meses en prisión. A finales de 1960, Manolo Tavárez y Leandro Guzmán, esposo de María Teresa, fueron trasladados a la cárcel de Puerto Plata, al otro lado de la cordillera. Para visitarlos, las hermanas tenían que recorrer una carretera de montaña solitaria. Muchos de su entorno pensaron que el traslado era una trampa.
+
+## El último día
+
+Ese viernes **25 de noviembre de 1960**, Patria, Minerva y María Teresa viajaron desde Salcedo hasta Puerto Plata para visitar en la fortaleza a Manolo Tavárez y Leandro Guzmán. El marido de Patria, Pedro González, seguía preso en otra cárcel. Las acompañaba Rufino de la Cruz, que conducía el jeep. Dedé, la cuarta hermana, se quedó en casa.
+
+Según los testimonios recogidos después, familiares y amigos les habían pedido que no hicieran ese viaje: circulaban rumores de que el régimen preparaba algo contra ellas. Hicieron la visita y emprendieron el regreso por la carretera de montaña que cruza la cordillera Septentrional. No llegaron a casa. Al día siguiente, la prensa del régimen informó de un «accidente» en el que el jeep había caído por un barranco.
 
 ## La orden
 
@@ -69,5 +77,16 @@ En 1977, Peña Rivera publicó en Nueva York sus memorias, *Historia oculta de u
 El asesinato de las Mirabal conmocionó al país y, según la mayoría de los historiadores, aceleró la caída de Trujillo. Pasó de ser un crimen político más a convertirse en un símbolo internacional. En 1981, el Primer Encuentro Feminista de Latinoamérica y el Caribe, celebrado en Bogotá, propuso el 25 de noviembre como día contra la violencia hacia las mujeres. En 1999, la Asamblea General de la ONU lo declaró oficialmente Día Internacional de la Eliminación de la Violencia contra la Mujer.
 
 Dedé Mirabal, la hermana que sobrevivió por no estar implicada en la clandestinidad, dedicó su vida a guardar su memoria en la casa museo de Salcedo hasta su muerte en 2014. "Las Mariposas" aparecen hoy en el billete de 200 pesos dominicanos.
+
+## Qué se sabe y qué sigue en duda
+
+**Lo que se sabe con certeza:** que fue un asesinato y no un accidente; que lo ejecutó un comando del SIM al mando de Ciriaco de la Rosa, bajo la dirección de Peña Rivera; que hubo un juicio en 1962 con condenas de 20 a 30 años, y que ninguno de los condenados las cumplió.
+
+**Lo que sigue en discusión:**
+
+- **El lugar exacto de la emboscada.** La sentencia lo sitúa cerca del puente de Mara-Picá; otras versiones de los implicados lo ubican en otros puntos del camino.
+- **Quién dio la orden.** La sentencia afirma que Trujillo dio las instrucciones al jefe del SIM, Cándido Torres Tejada; Peña Rivera, en sus memorias, solo reconoce que la orden le llegó de arriba. No hay un documento escrito de Trujillo.
+- **El papel de Johnny Abbes García.** Como jefe de los servicios de inteligencia, se le señala como pieza clave, pero nunca fue juzgado por este crimen.
+- **Por qué se trasladó a los maridos a Puerto Plata.** Muchos lo interpretan como una trampa para obligar a las hermanas a recorrer esa carretera, pero no hay prueba documental de que se planeara así.
 
 Si quieres conocer cómo fueron las últimas horas de las hermanas Mirabal, mira nuestro documental completo en el canal de Así Fue la Historia.

@@ -349,6 +349,8 @@ def main():
         for k, v in (imgs.get(a["slug"]) or {}).items():
             a.setdefault(k, v)
     articulos.sort(key=lambda a: str(a["fecha"]), reverse=True)
+    # Historias más buscadas: artículos con campo `historia: N` (orden de la colección)
+    historias = sorted([a for a in articulos if a.get("historia")], key=lambda a: int(a["historia"]))
 
     # Efemérides: efemerides-MM.yaml (raíz o content/), 2-3 por día
     efemerides = {}
@@ -394,7 +396,8 @@ def main():
             paginas.append(canon)
 
     comun = dict(episodios=episodios, dictadores=dictadores, grupos=grupos,
-                 cronologia=cronologia, biblioteca=biblioteca, videos=videos, finales=FINALES)
+                 cronologia=cronologia, biblioteca=biblioteca, videos=videos, finales=FINALES,
+                 historias=historias)
 
     render("home.html", "index.html", **comun)
     render("serie.html", "series/asi-murieron-los-dictadores/index.html", **comun)
@@ -420,6 +423,8 @@ def main():
     render("enlaces.html", "enlaces/index.html", articulos=articulos, **comun)
     if articulos:
         render("blog.html", "blog/index.html", articulos=articulos, **comun)
+        if historias:
+            render("historias.html", "historias/index.html", **comun)
         for a in articulos:
             otros = [o for o in articulos if o is not a][:5]
             render("articulo.html", f"blog/{a['slug']}/index.html", a=a, otros=otros, **comun)
