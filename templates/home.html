@@ -42,6 +42,33 @@
   </div>
 </section>
 
+{% if historias %}
+<section class="seccion" aria-labelledby="hist-titulo">
+  <div class="envoltura">
+    <div class="seccion-cabeza">
+      <div>
+        <span class="etiqueta oro">Historias</span>
+        <h2 id="hist-titulo">Las historias más buscadas</h2>
+        <p class="bajada">Qué pasó, paso a paso, con el documental, las fechas y lo que sigue en duda.</p>
+      </div>
+      <a class="boton fantasma" href="{{ url('historias') }}">Ver todas</a>
+    </div>
+    <div class="lista-blog">
+      {% for a in historias %}
+      <a class="tarjeta-blog" href="{{ url('blog/' ~ a.slug) }}">
+        {% if a.imagen %}<img src="{{ a.imagen }}" alt="{{ a.imagen_alt or '' }}" loading="lazy" width="480" height="270">{% elif a.video %}<img src="https://i.ytimg.com/vi/{{ a.video }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">{% endif %}
+        <div>
+          <span class="etiqueta oro">{{ a.categoria }}</span>
+          <h2>{{ a.titulo }}</h2>
+          <p>{{ a.descripcion }}</p>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="seccion" aria-labelledby="exp-titulo">
   <div class="envoltura">
     <div class="seccion-cabeza">

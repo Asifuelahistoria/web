@@ -17,13 +17,18 @@
     {% if a.imagen %}<figure class="art-foto"><img src="{{ a.imagen }}" alt="{{ a.imagen_alt or a.titulo }}" width="960" height="540" fetchpriority="high"><figcaption>{{ a.imagen_alt }}{% if a.credito %} · {% if a.imagen_pagina %}<a href="{{ a.imagen_pagina }}" target="_blank" rel="noopener">{{ a.credito }}</a>{% else %}{{ a.credito }}{% endif %}{% endif %}</figcaption></figure>{% endif %}
   </div>
 </section>
+<style>.hist-video-acc{font-family:var(--mono);font-size:.82rem;margin:8px 0 1.6em}.hist-mas{background:var(--carbon);border:1px solid var(--linea);border-radius:4px;padding:18px 22px;margin:2em 0}.hist-mas h2{margin-top:0}.hist-mas ol{padding-left:1.2em}</style>
 <div class="envoltura articulo">
   <article class="prosa">
     <div class="respuesta-corta"><span class="etiqueta oro">En pocas palabras</span>{{ a.respuesta_html | safe }}</div>
+    {% if a.historia and a.video %}
+    {% if not preview %}<iframe class="video" src="https://www.youtube-nocookie.com/embed/{{ a.video }}" title="{{ a.titulo }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>{% endif %}
+    <p class="hist-video-acc"><a href="https://www.youtube.com/watch?v={{ a.video }}" target="_blank" rel="noopener">Ver en YouTube</a> · <a href="{{ cfg.youtube_canal }}?sub_confirmation=1" target="_blank" rel="noopener">Suscribirme en YouTube</a></p>
+    {% endif %}
     {% if a.datos %}<dl class="ficha-datos">{% for k, v in a.datos %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>{% endif %}
     {{ a.html | safe }}
     {{ m.cta_libro(cfg, url) }}
-    {% if a.video %}
+    {% if a.video and not a.historia %}
     <h2>Míralo en video</h2>
     {% if not preview %}<iframe class="video" src="https://www.youtube-nocookie.com/embed/{{ a.video }}" title="{{ a.titulo }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     {% else %}<div class="video-pendiente"><a class="boton" href="https://www.youtube.com/watch?v={{ a.video }}" target="_blank" rel="noopener">Ver en YouTube</a></div>{% endif %}
@@ -31,6 +36,14 @@
     {% if a.fuentes %}
     <h2>Fuentes</h2>
     <ul class="fuentes">{% for t, u in a.fuentes %}<li>{% if u %}<a href="{{ u }}" target="_blank" rel="noopener">{{ t }}</a>{% else %}{{ t }}{% endif %}</li>{% endfor %}</ul>
+    {% endif %}
+    {% if a.historia %}
+    {% if a.expediente %}<p>Ficha resumida: <a href="{{ url('dictadores/' ~ a.expediente) }}">el expediente en la serie «Así murieron los dictadores»</a>.</p>{% endif %}
+    <nav class="hist-mas" aria-label="Historias más buscadas">
+      <h2>Las historias más buscadas</h2>
+      <ol>{% for h in historias if h.slug != a.slug %}<li><a href="{{ url('blog/' ~ h.slug) }}">{{ h.titulo }}</a></li>{% endfor %}</ol>
+      <p><a href="{{ url('series/asi-murieron-los-dictadores') }}">Serie «Así murieron los dictadores»</a> · <a href="{{ url('historias') }}">Todas las historias</a> · <a href="{{ cfg.payhip_libro_dictadores or url('libros') }}"{% if cfg.payhip_libro_dictadores %} target="_blank" rel="noopener"{% endif %}>El libro por {{ cfg.precio_libro }}</a></p>
+    </nav>
     {% endif %}
   </article>
   <aside class="lateral">
