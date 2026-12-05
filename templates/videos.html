@@ -29,12 +29,15 @@
   <div class="envoltura">
     <div class="seccion-cabeza"><div><span class="etiqueta oro">Archivo completo</span><h2 id="todos-v">Todos los videos</h2></div></div>
     <div class="rejilla">
-      {% for v in videos %}
+      {% for v in videos %}{% set art = art_por_video.get(v.id) %}
+      <div style="display:grid;gap:8px;min-width:0">
       <a href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener" style="display:grid;gap:10px;text-decoration:none;color:var(--papel);min-width:0">
         <span class="miniatura"><img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></span>
         <span class="etiqueta">{{ v.publicado[:10] | fecha }}</span>
         <span style="font-family:var(--display);font-size:1.6rem;line-height:1">{{ v.titulo }}</span>
       </a>
+      {% if art %}<a href="{{ url('blog/' ~ art.slug) }}" style="font-family:var(--mono);font-size:.8rem;color:var(--oro)">📖 Leer el artículo con fuentes</a>{% endif %}
+      </div>
       {% endfor %}
     </div>
   </div>
