@@ -371,6 +371,8 @@ def main():
         efe_meses.append({"mes": m, "nombre": MESES[m - 1], "dias": [x for x in efe_dias if x["mes"] == m]})
 
     paginas = []
+    # Páginas fuera de Google (AdSense: "contenido de poco valor", 5 dic 2026): sin sitemap, noindex y sin anuncios
+    NOINDEX = ("v/", "noticias/", "tendencias/", "gracias/")
 
     def render(tpl, out, **ctx):
         depth = out.count("/")
@@ -392,12 +394,13 @@ def main():
         dest = DIST / out
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(html, encoding="utf-8")
-        if out.endswith("index.html"):
+        if out.endswith("index.html") and not out.startswith(NOINDEX):
             paginas.append(canon)
 
     comun = dict(episodios=episodios, dictadores=dictadores, grupos=grupos,
                  cronologia=cronologia, biblioteca=biblioteca, videos=videos, finales=FINALES,
-                 historias=historias)
+                 historias=historias,
+                 art_por_video={a["video"]: a for a in articulos if a.get("video")})
 
     render("home.html", "index.html", **comun)
     render("serie.html", "series/asi-murieron-los-dictadores/index.html", **comun)
