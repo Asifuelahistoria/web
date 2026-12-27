@@ -1,0 +1,968 @@
+mes: 1
+entradas:
+- dia: 1
+  anio: 1959
+  titulo: Batista huye y triunfa la Revolución cubana
+  pais: Cuba
+  texto: En la madrugada del 1 de enero de 1959, Fulgencio Batista abandonó Cuba rumbo a República Dominicana ante el avance del Ejército Rebelde. Su salida puso fin a la dictadura iniciada con el golpe de 1952 y abrió paso al gobierno revolucionario encabezado por Fidel Castro.
+  fuente:
+  - HISTORY
+  - https://www.history.com/this-day-in-history/January-1/batista-forced-out-by-castro-led-revolution
+  video: g34qXjGbNqA
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/c/c1/Batista2.png
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Batista2.png
+  credito: Gobierno de Cuba · Dominio público · Wikimedia Commons
+- dia: 1
+  anio: 1804
+  titulo: Haití proclama su independencia
+  pais: Haití
+  texto: En Gonaïves, Jean-Jacques Dessalines proclamó la independencia de Haití tras derrotar al ejército francés. Fue el primer país de América Latina y el Caribe en independizarse y la primera república surgida de una rebelión de esclavos.
+  fuente:
+  - Comisión Nacional de los Derechos Humanos (México)
+  - https://www.cndh.org.mx/sites/default/files/documentos/2026-01/FRI_ENE_1-1.pdf
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/e/e7/Jean_Jacques_Dessalines.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Jean_Jacques_Dessalines.jpg
+  credito: Louis Rigaud · Dominio público · Wikimedia Commons
+- dia: 1
+  anio: 1994
+  titulo: Levantamiento zapatista en Chiapas
+  pais: México
+  texto: El Ejército Zapatista de Liberación Nacional (EZLN) se alzó en armas y tomó varias cabeceras municipales de Chiapas, entre ellas San Cristóbal de las Casas, el mismo día en que entraba en vigor el TLCAN. Los combates duraron hasta el alto el fuego del 12 de enero.
+  fuente:
+  - Excélsior
+  - https://www.excelsior.com.mx/nacional/ezln-30-anos-lucha-6-gobiernos-ajeno-clase-politica/1627991
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/SubMarcosHorseFromAfar.jpg/960px-SubMarcosHorseFromAfar.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:SubMarcosHorseFromAfar.jpg
+  credito: Jose Villa · CC BY-SA 3.0 · Wikimedia Commons
+- dia: 2
+  anio: 1959
+  titulo: Las columnas del Che y Camilo llegan a La Habana
+  pais: Cuba
+  texto: Un día después de la huida de Batista, las tropas rebeldes de Ernesto Che Guevara y Camilo Cienfuegos llegaron a La Habana, donde ocuparon la fortaleza de La Cabaña y el campamento de Columbia. Ese mismo día, Fidel Castro inició desde Santiago su caravana hacia la capital.
+  fuente:
+  - EFE (Diario de Yucatán)
+  - https://www.yucatan.com.mx/internacional/america/2018/12/28/cronologia-de-los-60-anos-de-revolucion-en-cuba.html
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/3/30/Camilo_Cienfuegos.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Camilo_Cienfuegos.jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 2
+  anio: 1933
+  titulo: Los marines de EE. UU. se retiran de Nicaragua
+  pais: Nicaragua
+  texto: Los últimos marines estadounidenses abandonaron Nicaragua, poniendo fin a la ocupación iniciada en 1926 y a la guerra contra la guerrilla de Augusto César Sandino. Atrás quedó una Guardia Nacional dirigida por Anastasio Somoza García.
+  fuente:
+  - Office of the Historian, Departamento de Estado de EE. UU.
+  - https://history.state.gov/historicaldocuments/frus1933v05/d763
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/6/60/Augusto_C%C3%A9sar_Sandino.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Augusto_C%C3%A9sar_Sandino.jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 3
+  anio: 2026
+  titulo: Estados Unidos captura a Nicolás Maduro
+  pais: Venezuela
+  texto: En la madrugada del 3 de enero de 2026, una operación militar estadounidense en Caracas terminó con la captura de Nicolás Maduro y de su esposa, Cilia Flores. Ambos fueron trasladados a Nueva York, donde enfrentan cargos por narcotráfico y narcoterrorismo.
+  fuente:
+  - El Comercio (Ecuador)
+  - https://www.elcomercio.com/actualidad/mundo/nicolas-maduro-capturados-dormian-foto-cilia-flores/
+  video: t8CiuXgqsCQ
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Nicol%C3%A1s_Maduro_official_portrait_3x4.png/960px-Nicol%C3%A1s_Maduro_official_portrait_3x4.png
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_official_portrait_3x4.png
+  credito: Presidencia de Venezuela · Dominio público · Wikimedia Commons
+- dia: 3
+  anio: 1961
+  titulo: Estados Unidos rompe relaciones con Cuba
+  pais: Cuba
+  texto: El gobierno de Dwight Eisenhower rompió las relaciones diplomáticas y consulares con Cuba, dos años después del triunfo de la Revolución y a pocos días de la llegada de John F. Kennedy. La ruptura duró hasta 2015.
+  fuente:
+  - Office of the Historian, Departamento de Estado de EE. UU.
+  - https://history.state.gov/countries/cuba
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959_(cropped)(3).jpg/960px-Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959_(cropped)(3).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959_(cropped)(3).jpg
+  credito: Casa Blanca · Dominio público · Wikimedia Commons
+- dia: 3
+  anio: 1990
+  titulo: Manuel Noriega se entrega a Estados Unidos
+  pais: Panamá
+  texto: Tras diez días refugiado en la Nunciatura Apostólica durante la invasión estadounidense de Panamá, el general Manuel Antonio Noriega se entregó a las tropas de EE. UU. Fue trasladado a Florida, juzgado y condenado por narcotráfico.
+  fuente:
+  - HISTORY
+  - https://www.history.com/this-day-in-history/January-3/noriega-surrenders-to-u-s
+  video: Hu7-JwHpmac
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Manuel_Noriega_1990_U.S._Marshal_mugshot.jpg/960px-Manuel_Noriega_1990_U.S._Marshal_mugshot.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Manuel_Noriega_1990_U.S._Marshal_mugshot.jpg
+  credito: U.S. Marshals Service · Dominio público · Wikimedia Commons
+- dia: 4
+  anio: 1978
+  titulo: Pinochet celebra la Consulta Nacional
+  pais: Chile
+  texto: La dictadura de Augusto Pinochet convocó una Consulta Nacional para respaldar al gobierno frente a una resolución de la ONU que condenaba las violaciones de derechos humanos en Chile. Se realizó bajo estado de excepción, sin registros electorales y con la prensa censurada.
+  fuente:
+  - Memoria Chilena (Biblioteca Nacional de Chile)
+  - https://www.bibliotecanacionaldigital.gob.cl/pywb/all/20210628024747mp_/http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0042492.pdf
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Augusto_Pinochet_foto_oficial_(3x4_cropped).jpg/960px-Augusto_Pinochet_foto_oficial_(3x4_cropped).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Augusto_Pinochet_foto_oficial_(3x4_cropped).jpg
+  credito: Ministerio de Relaciones Exteriores de Chile · CC BY 2.0 cl · Wikimedia Commons
+- dia: 4
+  anio: 2005
+  titulo: La Corte Suprema confirma el procesamiento de Pinochet por la Operación Cóndor
+  pais: Chile
+  texto: Por tres votos contra dos, la Corte Suprema de Chile confirmó el procesamiento y el arresto domiciliario de Augusto Pinochet por nueve secuestros y un homicidio ligados a la Operación Cóndor, ordenados por el juez Juan Guzmán Tapia.
+  fuente:
+  - Human Rights Watch
+  - https://www.hrw.org/es/news/2005/01/04/chile-la-corte-suprema-confirma-el-auto-de-procesamiento-de-pinochet
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Juan_Guzm%C3%A1n_Tapia_-_IPS.jpg/960px-Juan_Guzm%C3%A1n_Tapia_-_IPS.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Juan_Guzm%C3%A1n_Tapia_-_IPS.jpg
+  credito: Institute for Policy Studies · CC BY 2.0 · Wikimedia Commons
+- dia: 5
+  anio: 2026
+  titulo: Maduro se declara no culpable en Nueva York
+  pais: Venezuela
+  texto: Dos días después de su captura, Nicolás Maduro compareció junto a Cilia Flores ante un tribunal federal de Manhattan y se declaró no culpable de los cargos de narcoterrorismo y narcotráfico. El juez fijó una nueva audiencia para marzo.
+  fuente:
+  - Expansión
+  - https://expansion.mx/mundo/2026/01/05/nicolas-maduro-se-declara-no-culpable-ante-la-justicia-de-estados-unidos
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Nicol%C3%A1s_Maduro_official_portrait_3x4.png/960px-Nicol%C3%A1s_Maduro_official_portrait_3x4.png
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_official_portrait_3x4.png
+  credito: Presidencia de Venezuela · Dominio público · Wikimedia Commons
+- dia: 5
+  anio: 2026
+  titulo: Delcy Rodríguez jura como presidenta encargada de Venezuela
+  pais: Venezuela
+  texto: La vicepresidenta Delcy Rodríguez juró ante la Asamblea Nacional como presidenta encargada de Venezuela tras la captura de Maduro. Se convirtió en la primera mujer en ejercer la presidencia del país.
+  fuente:
+  - Expansión
+  - https://expansion.mx/mundo/2026/01/05/delcy-rodriguez-jura-como-presidenta-interina-entre-promesas-de-rescatar-a-maduro
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Delcy_Rodr%C3%ADguez_-_02_(19-01-2026)_(cropped).jpg/960px-Delcy_Rodr%C3%ADguez_-_02_(19-01-2026)_(cropped).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Delcy_Rodr%C3%ADguez_-_02_(19-01-2026)_(cropped).jpg
+  credito: Presidencia de Venezuela · Dominio público · Wikimedia Commons
+- dia: 6
+  anio: 1915
+  titulo: Carranza promulga la Ley Agraria
+  pais: México
+  texto: En plena Revolución mexicana, Venustiano Carranza promulgó en Veracruz la Ley Agraria del 6 de enero, redactada por Luis Cabrera. Ordenaba restituir y dotar de tierras a los pueblos despojados y fue la base de la reforma agraria del artículo 27 de la Constitución de 1917.
+  fuente:
+  - Comisión Nacional de los Derechos Humanos (México)
+  - https://www.cndh.org.mx/sites/default/files/documentos/2026-01/FRN_ENE_6.pdf
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Portrait_of_Venustiano_Carranza_(cropped).jpg/960px-Portrait_of_Venustiano_Carranza_(cropped).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Portrait_of_Venustiano_Carranza_(cropped).jpg
+  credito: Harris & Ewing · Dominio público · Wikimedia Commons
+- dia: 6
+  anio: 2021
+  titulo: Asalto al Capitolio de Estados Unidos
+  pais: Estados Unidos
+  texto: Miles de seguidores de Donald Trump irrumpieron en el Capitolio de Washington para impedir la certificación de la victoria electoral de Joe Biden. El Congreso reanudó la sesión horas después y ratificó el resultado.
+  fuente:
+  - Expansión
+  - https://expansion.mx/mundo/2022/01/06/del-mitin-al-asalto-asi-fue-la-toma-del-capitolio-de-estados-unidos
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Capitol,_Washington,_D.C._USA12.jpg/960px-Capitol,_Washington,_D.C._USA12.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Capitol,_Washington,_D.C._USA12.jpg
+  credito: Diego Delso · CC BY-SA 3.0 · Wikimedia Commons
+- dia: 7
+  anio: 1919
+  titulo: Comienza la Semana Trágica en Buenos Aires
+  pais: Argentina
+  texto: Un tiroteo frente a los talleres metalúrgicos Vasena, en huelga, dejó varios obreros muertos y desató una semana de huelga general y represión policial, militar y parapolicial bajo el gobierno de Hipólito Yrigoyen. Las cifras de muertos son discutidas y van de más de un centenar a varios cientos.
+  fuente:
+  - Diario de Cuyo
+  - https://diariodecuyo.com.ar/argentina/A-100-anos-de-una-de-las-paginas-mas-negras-de-la-historia-argentina-20190106-0065.html
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Talleres_Vasena_restos,_Plaza_Mart%C3%ADn_Fierro_01.JPG/960px-Talleres_Vasena_restos,_Plaza_Mart%C3%ADn_Fierro_01.JPG
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Talleres_Vasena_restos,_Plaza_Mart%C3%ADn_Fierro_01.JPG
+  credito: Roberto Fiadone · CC BY-SA 4.0 · Wikimedia Commons
+- dia: 7
+  anio: 1959
+  titulo: Estados Unidos reconoce al nuevo gobierno cubano
+  pais: Cuba
+  texto: Seis días después de la caída de Batista, Washington reconoció al gobierno provisional encabezado por el presidente Manuel Urrutia. Las relaciones entre ambos países se deterioraron rápidamente en los meses siguientes.
+  fuente:
+  - HISTORY
+  - https://www.history.com/this-day-in-history/january-7/united-states-recognizes-new-cuban-government
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/5/53/Manuel_Urrutia_Lle%C3%B3,_president_of_Cuba_(cropped).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Manuel_Urrutia_Lle%C3%B3,_president_of_Cuba_(cropped).jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 8
+  anio: 1959
+  titulo: Fidel Castro entra en La Habana
+  pais: Cuba
+  texto: Al frente de la Caravana de la Libertad, Fidel Castro llegó a La Habana y pronunció de noche su discurso en el campamento de Columbia. Allí preguntó "¿Voy bien, Camilo?" y unas palomas blancas se posaron cerca de él, una de ellas en su hombro.
+  fuente:
+  - HISTORY
+  - https://www.history.com/this-day-in-history/january-8/fidel-castro-arrives-in-havana-after-deposing-batista-regime
+  video: MVL4fxPVsLo
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/4/4a/Fidel_Castro_1950s.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Fidel_Castro_1950s.jpg
+  credito: Mondadori · Dominio público · Wikimedia Commons
+- dia: 8
+  anio: 2023
+  titulo: Asalto a las sedes de los tres poderes en Brasilia
+  pais: Brasil
+  texto: Miles de partidarios del expresidente Jair Bolsonaro invadieron y destrozaron el Congreso, el Palacio del Planalto y el Supremo Tribunal Federal, una semana después de la toma de posesión de Lula da Silva. Las fuerzas de seguridad recuperaron el control horas después.
+  fuente:
+  - Voz de América
+  - https://www.vozdeamerica.com/a/en-fotos-partidarios-de-bolsonaro-asaltan-el-congreso-de-brasil-/6910819.html
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Pal%C3%A1cio_do_Planalto_Bras%C3%ADlia_1962.png/960px-Pal%C3%A1cio_do_Planalto_Bras%C3%ADlia_1962.png
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Planalto_Bras%C3%ADlia_1962.png
+  credito: Gobierno de Brasil · Dominio público · Wikimedia Commons
+- dia: 9
+  anio: 1964
+  titulo: Día de los Mártires en Panamá
+  pais: Panamá
+  texto: Estudiantes del Instituto Nacional marcharon a la Zona del Canal para izar la bandera panameña en la Escuela Superior de Balboa. Los enfrentamientos de los días siguientes dejaron 21 panameños muertos y marcaron el camino hacia la devolución del Canal.
+  fuente:
+  - Canal de Panamá
+  - https://pancanal.com/el-9-de-enero-en-la-historia-del-canal-de-panama/
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/1930s,_Panama_Canal_Zone_-_Quarry_Heights_-_NARA_-_68148050_(cropped).jpg/960px-1930s,_Panama_Canal_Zone_-_Quarry_Heights_-_NARA_-_68148050_(cropped).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:1930s,_Panama_Canal_Zone_-_Quarry_Heights_-_NARA_-_68148050_(cropped).jpg
+  credito: NARA · Dominio público · Wikimedia Commons
+- dia: 9
+  anio: 1937
+  titulo: León Trotski llega a México
+  pais: México
+  texto: Expulsado de la URSS y sin país que lo acogiera, León Trotski desembarcó en Tampico con su esposa Natalia Sedova, gracias al asilo concedido por Lázaro Cárdenas. Vivió en Coyoacán hasta su asesinato en 1940.
+  fuente:
+  - Gaceta UNAM
+  - https://www.gaceta.unam.mx/hace-80-anos-murio-asesinado-leon-trotski/
+  video: 6iHKUn7J2Y4
+  articulo: como-mataron-a-leon-trotsky
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Le%C3%B3n_trotski_1924_color.jpg/960px-Le%C3%B3n_trotski_1924_color.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Le%C3%B3n_trotski_1924_color.jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 9
+  anio: 2000
+  titulo: Ecuador anuncia la dolarización
+  pais: Ecuador
+  texto: En plena crisis financiera, el presidente Jamil Mahuad anunció en cadena nacional que el dólar sustituiría al sucre, a un cambio de 25.000 sucres por dólar. Doce días después fue derrocado, y su sucesor, Gustavo Noboa, mantuvo la medida.
+  fuente:
+  - El Comercio (Ecuador)
+  - https://www.elcomercio.com/actualidad/politica/ocho-meses-duro-agonia-de.html
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Jamil_Mahuad_01_corte.png/960px-Jamil_Mahuad_01_corte.png
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Jamil_Mahuad_01_corte.png
+  credito: Pedroparker04 · CC0 · Wikimedia Commons
+- dia: 10
+  anio: 1978
+  titulo: Asesinan a Pedro Joaquín Chamorro
+  pais: Nicaragua
+  texto: El director del diario La Prensa y opositor a Anastasio Somoza Debayle fue asesinado a tiros en Managua cuando se dirigía a su trabajo. Su muerte desató protestas y una huelga general que aceleraron la caída de la dictadura en 1979; la autoría intelectual nunca se aclaró.
+  fuente:
+  - La Prensa (Nicaragua)
+  - https://www.laprensani.com/2017/01/10/nacionales/2161049-el-asesinato-de-pedro-joaquin-chamorro
+  video: GgG9ZeU_qCk
+  articulo: quien-mato-a-pedro-joaquin-chamorro
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/En_el_centenario_de_Pedro_Joaqu%C3%ADn_Chamorro_Cardenal.jpg/960px-En_el_centenario_de_Pedro_Joaqu%C3%ADn_Chamorro_Cardenal.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:En_el_centenario_de_Pedro_Joaqu%C3%ADn_Chamorro_Cardenal.jpg
+  credito: Confidencial · CC BY 3.0 · Wikimedia Commons
+- dia: 10
+  anio: 2007
+  titulo: Daniel Ortega vuelve a la presidencia de Nicaragua
+  pais: Nicaragua
+  texto: El líder sandinista Daniel Ortega asumió de nuevo la presidencia de Nicaragua, casi 17 años después de perder el poder en las urnas frente a Violeta Barrios de Chamorro. Desde entonces se ha mantenido en el cargo.
+  fuente:
+  - La Nación (Costa Rica)
+  - https://www.nacion.com/el-mundo/el-sandinista-daniel-ortega-regreso-al-poder-en-nicaragua/L2XD2ZI7SNFVVPTXWF4UYUYIUI/story/
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/a/a5/Daniel_Ortega_on_July_20,_2024_(2).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Daniel_Ortega_on_July_20,_2024_(2).jpg
+  credito: Duma Estatal de Rusia · CC BY 4.0 · Wikimedia Commons
+- dia: 11
+  anio: 2002
+  titulo: Llegan los primeros presos al centro de detención de Guantánamo
+  pais: Cuba / Estados Unidos
+  texto: Los primeros 20 detenidos capturados en Afganistán llegaron al Campo X-Ray, en la base naval estadounidense de Guantánamo, en Cuba. Fue el inicio de una prisión de detención indefinida sin juicio que, con los años, recibió a cerca de 780 personas y se convirtió en símbolo de la llamada guerra contra el terrorismo.
+  fuente:
+  - Human Rights Watch
+  - https://www.hrw.org/news/2012/01/06/guantanamo-ten-years
+  video: uB-A6J_35yI
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/7/7f/PessinGuantanamoCampFiveGate210.JPG
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:PessinGuantanamoCampFiveGate210.JPG
+  credito: A. Pessin · Dominio público · Wikimedia Commons
+- dia: 11
+  anio: 1929
+  titulo: Muere en México Julio Antonio Mella tras ser baleado
+  pais: México / Cuba
+  texto: El dirigente estudiantil y cofundador del Partido Comunista de Cuba murió en la madrugada del 11 de enero de 1929, horas después de recibir dos disparos en una calle de Ciudad de México mientras caminaba con la fotógrafa Tina Modotti. La autoría del crimen sigue siendo objeto de debate entre historiadores.
+  fuente:
+  - Revista Historias (INAH)
+  - https://revistas.inah.gob.mx/index.php/historias/article/download/14056/15150/28380
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/3/3d/Julio_Antonio_Mella_2.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Julio_Antonio_Mella_2.jpg
+  credito: Tina Modotti · Dominio público · Wikimedia Commons
+- dia: 12
+  anio: 2010
+  titulo: Un terremoto de magnitud 7 devasta Haití
+  pais: Haití
+  texto: A las 16:53 hora local, un sismo de magnitud 7,0 con epicentro cerca de Léogâne, a pocos kilómetros de Puerto Príncipe, destruyó buena parte de la capital haitiana, incluido el Palacio Nacional. Es una de las catástrofes humanitarias más graves registradas en América, con cientos de miles de muertos.
+  fuente:
+  - USGS
+  - https://earthquake.usgs.gov/earthquakes/eventpage/usp000h60h
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/8/87/Palacio_presidencial_de_Haiti.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Palacio_presidencial_de_Haiti.jpg
+  credito: Michelle Walz Eriksson · CC BY 2.0 · Wikimedia Commons
+- dia: 12
+  anio: 1959
+  titulo: Fusilamientos masivos en la Loma de San Juan
+  pais: Cuba
+  texto: Once días después del triunfo revolucionario, unos 71 militares, policías y colaboradores del régimen de Batista fueron fusilados y enterrados en una fosa común en la Loma de San Juan, en Santiago de Cuba, tras juicios sumarísimos. Raúl Castro era entonces el jefe militar de la provincia de Oriente.
+  fuente:
+  - Office of the Historian (Departamento de Estado de EE. UU.)
+  - https://history.state.gov/historicaldocuments/frus1958-60v06/d225
+  video: ''
+  articulo: victimas-del-paredon-fusilamientos-en-cuba-1959
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/9/9b/Frank_Sturgis_sobre_una_fosa_com%C3%BAn_de_la_masacre_de_la_Loma_de_San_Juan.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Frank_Sturgis_sobre_una_fosa_com%C3%BAn_de_la_masacre_de_la_Loma_de_San_Juan.jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 13
+  anio: 2001
+  titulo: Terremoto en El Salvador y tragedia de Las Colinas
+  pais: El Salvador
+  texto: Un sismo de magnitud 7,7 con epicentro frente a la costa de Usulután sacudió El Salvador durante 45 segundos. Dejó 944 muertos y más de un millón de damnificados; la peor tragedia ocurrió en la colonia Las Colinas, en Santa Tecla, sepultada por un deslave de la cordillera del Bálsamo.
+  fuente:
+  - El Diario de Hoy
+  - https://www.elsalvador.com/?p=1258157
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: ''
+  imagen_pagina: ''
+  credito: ''
+- dia: 13
+  anio: 1898
+  titulo: Zola publica «J'accuse...!» en defensa de Dreyfus
+  pais: Francia
+  texto: El diario L'Aurore publicó la carta abierta de Émile Zola al presidente Félix Faure, en la que acusaba al Ejército y al Gobierno francés de condenar injustamente al capitán Alfred Dreyfus. El texto reavivó el caso Dreyfus y se convirtió en uno de los artículos de prensa más influyentes de la historia.
+  fuente:
+  - House of European History
+  - https://online-collection.historia.europa.eu/en/collection/item/22116
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/J%E2%80%99accuse.jpg/960px-J%E2%80%99accuse.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:J%E2%80%99accuse.jpg
+  credito: L'Aurore · Dominio público · Wikimedia Commons
+- dia: 14
+  anio: 1986
+  titulo: Vinicio Cerezo asume como primer presidente civil en años en Guatemala
+  pais: Guatemala
+  texto: El democristiano Vinicio Cerezo tomó posesión de la presidencia, el mismo día en que entró en vigor la nueva Constitución. Fue el primer civil elegido democráticamente tras una larga etapa de gobiernos militares y abrió la llamada era democrática guatemalteca.
+  fuente:
+  - Prensa Libre
+  - https://www.prensalibre.com/?p=25750440
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/e/e6/Foto_oficial_de_Presidente_Vinicio_Cerezo_(cropped_2).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Presidente_Vinicio_Cerezo_(cropped_2).jpg
+  credito: Gobierno de Guatemala · Dominio público · Wikimedia Commons
+- dia: 14
+  anio: 2011
+  titulo: Ben Ali huye de Túnez tras semanas de protestas
+  pais: Túnez
+  texto: Tras 23 años en el poder y casi un mes de protestas iniciadas por la inmolación del vendedor Mohamed Bouazizi, el presidente Zine El Abidine Ben Ali abandonó el país rumbo a Arabia Saudita. Su caída fue la primera de la llamada Primavera Árabe.
+  fuente:
+  - Al Jazeera
+  - https://www.aljazeera.com/news/2011/1/15/tunisias-ben-ali-flees-amid-unrest
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/7/7b/Zine_El_Abidine_Ben_Ali_(cropped).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Zine_El_Abidine_Ben_Ali_(cropped).jpg
+  credito: Autor desconocido · CC BY 2.0 · Wikimedia Commons
+- dia: 15
+  anio: 2006
+  titulo: Michelle Bachelet, primera mujer elegida presidenta de Chile
+  pais: Chile
+  texto: En la segunda vuelta electoral, la candidata socialista de la Concertación, Michelle Bachelet, se impuso a Sebastián Piñera con el 53,5 % de los votos. Se convirtió en la primera mujer en llegar a la presidencia de Chile y asumió el cargo el 11 de marzo de 2006.
+  fuente:
+  - Biblioteca del Congreso Nacional de Chile
+  - https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Michelle_Bachelet_Jeria
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Portrait_Michelle_Bachelet.jpg/960px-Portrait_Michelle_Bachelet.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Portrait_Michelle_Bachelet.jpg
+  credito: Gobierno de Chile · CC BY 3.0 cl · Wikimedia Commons
+- dia: 15
+  anio: 1919
+  titulo: Asesinan a Rosa Luxemburgo y Karl Liebknecht en Berlín
+  pais: Alemania
+  texto: Tras el aplastamiento del levantamiento espartaquista, miembros de los Freikorps detuvieron a los dirigentes comunistas Rosa Luxemburgo y Karl Liebknecht y los asesinaron esa misma noche. El cuerpo de Luxemburgo fue arrojado al canal Landwehr y no apareció hasta finales de mayo.
+  fuente:
+  - Deutsches Historisches Museum
+  - https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution-191819/ermordung-von-luxemburg-und-liebknecht
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rosa_Luxemburg.jpg/960px-Rosa_Luxemburg.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Rosa_Luxemburg.jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 16
+  anio: 1992
+  titulo: Firma de los Acuerdos de Paz de Chapultepec
+  pais: El Salvador / México
+  texto: En el Castillo de Chapultepec, en Ciudad de México, el Gobierno de Alfredo Cristiani y la guerrilla del FMLN firmaron los acuerdos de paz con mediación de la ONU. Pusieron fin a doce años de guerra civil en El Salvador, que dejó unos 75 000 muertos, y permitieron al FMLN convertirse en partido político.
+  fuente:
+  - El Diario de Hoy
+  - https://www.elsalvador.com/?p=1258808
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/XXIV_Conmemoraci%C3%B3n_de_los_Acuerdos_de_Paz._(24312587612).jpg/960px-XXIV_Conmemoraci%C3%B3n_de_los_Acuerdos_de_Paz._(24312587612).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:XXIV_Conmemoraci%C3%B3n_de_los_Acuerdos_de_Paz._(24312587612).jpg
+  credito: Presidencia de El Salvador · CC0 · Wikimedia Commons
+- dia: 16
+  anio: 1979
+  titulo: El sah de Irán abandona el país
+  pais: Irán
+  texto: Ante meses de protestas masivas contra su gobierno, Mohammad Reza Pahleví salió de Teherán junto a la emperatriz Farah y nunca regresó. Su partida abrió paso al regreso del ayatolá Jomeini y al triunfo de la Revolución islámica semanas después.
+  fuente:
+  - Dawn
+  - https://www.dawn.com/news/1458052
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Shah_Mohammad_Reza_Pahlavi,_1973.jpg/960px-Shah_Mohammad_Reza_Pahlavi,_1973.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Shah_Mohammad_Reza_Pahlavi,_1973.jpg
+  credito: Ghazarians · Dominio público · Wikimedia Commons
+- dia: 17
+  anio: 1961
+  titulo: Asesinato de Patrice Lumumba
+  pais: República Democrática del Congo
+  texto: El primer jefe de gobierno del Congo independiente, depuesto meses antes, fue trasladado a Katanga y ejecutado esa misma noche por separatistas katangueños con participación de oficiales belgas. Su cuerpo fue disuelto en ácido y su muerte lo convirtió en símbolo de la descolonización africana.
+  fuente:
+  - Al Jazeera
+  - https://www.aljazeera.com/amp/news/2021/1/17/dr-congo-honours-lumumba-60-years-on-from-his-assassination
+  video: wz_GazXX_8o
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/PatriceLumumba1960.jpg/960px-PatriceLumumba1960.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:PatriceLumumba1960.jpg
+  credito: Harry Pot / Anefo · CC BY 4.0 · Wikimedia Commons
+- dia: 17
+  anio: 1991
+  titulo: Comienza la Operación Tormenta del Desierto
+  pais: Irak / Kuwait
+  texto: Vencido el plazo de la ONU para que Irak se retirara de Kuwait, la coalición liderada por Estados Unidos inició una masiva campaña de bombardeos contra objetivos iraquíes. Fue el comienzo de la fase de combate de la guerra del Golfo, que terminó con el alto el fuego del 28 de febrero.
+  fuente:
+  - Air Force Historical Support Division
+  - https://www.afsouth.af.mil/News/Article-Display/Article/667470/operation-desert-shielddesert-storm/
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/3/35/WarGulf_photobox.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:WarGulf_photobox.jpg
+  credito: Gobierno de EE. UU. · Dominio público · Wikimedia Commons
+- dia: 18
+  anio: 1535
+  titulo: Francisco Pizarro funda Lima, la Ciudad de los Reyes
+  pais: Perú
+  texto: En el valle del río Rímac, el conquistador Francisco Pizarro fundó la Ciudad de los Reyes, pronto conocida como Lima. La ciudad se convirtió en la capital del Virreinato del Perú y, durante casi tres siglos, en el principal centro del poder español en América del Sur.
+  fuente:
+  - El Peruano
+  - https://elperuano.pe/noticia/113356-el-acta-de-fundacion-de-lima-486-anos-de-historia
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Portrait_of_Francisco_Pizarro.jpg/960px-Portrait_of_Francisco_Pizarro.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Portrait_of_Francisco_Pizarro.jpg
+  credito: Amable-Paul Coutan · Dominio público · Wikimedia Commons
+- dia: 18
+  anio: 1919
+  titulo: Se inaugura la Conferencia de Paz de París
+  pais: Francia
+  texto: Las potencias vencedoras de la Primera Guerra Mundial abrieron en el Quai d'Orsay las negociaciones de paz, sin la presencia de los países derrotados. De ella salieron el Tratado de Versalles y la Sociedad de Naciones; varios países latinoamericanos, como Brasil y Cuba, figuraron entre los firmantes.
+  fuente:
+  - Ministère de l'Europe et des Affaires étrangères (Francia)
+  - https://www.diplomatie.gouv.fr/en/the-ministry-and-its-network/archives-and-heritage/documents-from-the-diplomatic-archives/article/diplomatic-archives-the-peace-conference-paris-18-01-1919
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Big_four.jpg/960px-Big_four.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Big_four.jpg
+  credito: Edward N. Jackson (US Army Signal Corps) · Dominio público · Wikimedia Commons
+- dia: 19
+  anio: 1969
+  titulo: Muere Jan Palach, símbolo contra la ocupación soviética
+  pais: Checoslovaquia
+  texto: El estudiante de 20 años murió tres días después de prenderse fuego en la plaza de Wenceslao, en Praga, en protesta contra la invasión del Pacto de Varsovia que puso fin a la Primavera de Praga. Su muerte provocó manifestaciones masivas y lo convirtió en un símbolo de la resistencia frente al comunismo.
+  fuente:
+  - Radio Praga Internacional
+  - https://english.radio.cz/node/8141155
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/0/0c/Jan_Palach_foto_z_pr%C5%AFkazu.JPG
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Jan_Palach_foto_z_pr%C5%AFkazu.JPG
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 19
+  anio: 1966
+  titulo: Indira Gandhi elegida para dirigir el Gobierno de la India
+  pais: India
+  texto: Tras la muerte repentina del primer ministro Lal Bahadur Shastri, el grupo parlamentario del Partido del Congreso eligió a Indira Gandhi como líder frente a Morarji Desai, por 355 votos contra 169. Se convirtió así en la primera mujer en encabezar el Gobierno indio.
+  fuente:
+  - EBSCO Research Starters
+  - https://www.ebsco.com/research-starters/history/indira-gandhi-becomes-prime-minister-india
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Indira_Gandhi_official_portrait.png/960px-Indira_Gandhi_official_portrait.png
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Indira_Gandhi_official_portrait.png
+  credito: Prime Minister's Office · GODL-India · Wikimedia Commons
+- dia: 20
+  anio: 1839
+  titulo: Batalla de Yungay y fin de la Confederación Perú-Boliviana
+  pais: Perú / Chile / Bolivia
+  texto: El Ejército Unido Restaurador, formado por tropas chilenas y peruanas al mando del general Manuel Bulnes, derrotó en Yungay a las fuerzas del mariscal Andrés de Santa Cruz. La batalla puso fin a la guerra contra la Confederación Perú-Boliviana, que se disolvió ese mismo año.
+  fuente:
+  - Memoria Chilena (Biblioteca Nacional de Chile)
+  - https://www.memoriachilena.gob.cl/602/w3-article-639.html
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Battle_of_Yungay.jpg/960px-Battle_of_Yungay.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Battle_of_Yungay.jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 20
+  anio: 1973
+  titulo: Asesinato de Amílcar Cabral en Conakri
+  pais: Guinea-Bisáu / Cabo Verde
+  texto: El líder del PAIGC, que encabezaba la lucha por la independencia de Guinea-Bisáu y Cabo Verde frente a Portugal, fue asesinado a tiros frente a su casa en Conakri por miembros disidentes de su propio movimiento. Guinea-Bisáu proclamó su independencia ocho meses después.
+  fuente:
+  - Museu do Aljube
+  - https://www.museudoaljube.pt/en/2021/01/20/cabral-matadu-ma-i-ka-muri-cabral-was-killed-but-he-didnt-die/
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Cabral_2.png/960px-Cabral_2.png
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Cabral_2.png
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 20
+  anio: 1981
+  titulo: Liberados los rehenes de la embajada de EE. UU. en Teherán
+  pais: Irán / Estados Unidos
+  texto: Minutos después de la investidura de Ronald Reagan, Irán liberó a los 52 estadounidenses retenidos durante 444 días en la embajada de Teherán, tras los Acuerdos de Argel. La crisis marcó la ruptura duradera entre ambos países.
+  fuente:
+  - TIME
+  - https://time.com/3667056/freed-iranian-hostages/
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg/960px-Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 21
+  anio: 1959
+  titulo: Fidel Castro reúne una multitud frente al Palacio Presidencial para respaldar los juicios revolucionarios
+  pais: Cuba
+  texto: En plena campaña de la llamada Operación Verdad, Fidel Castro convocó una concentración masiva frente al Palacio Presidencial de La Habana. El acto buscó mostrar apoyo popular a los juicios y fusilamientos de antiguos miembros del régimen de Batista, criticados en la prensa internacional.
+  fuente:
+  - CubaNet
+  - https://www.cubanet.org/?p=96518
+  video: NMJfO2m5XMg
+  articulo: victimas-del-paredon-fusilamientos-en-cuba-1959
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/4/4a/Fidel_Castro_1950s.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Fidel_Castro_1950s.jpg
+  credito: Mondadori · Dominio público · Wikimedia Commons
+- dia: 21
+  anio: 1793
+  titulo: Luis XVI es guillotinado en París
+  pais: Francia
+  texto: El exrey Luis XVI fue ejecutado en la plaza de la Revolución tras ser condenado por la Convención Nacional. Su muerte marcó un punto de no retorno en la Revolución francesa y endureció la oposición de las monarquías europeas.
+  fuente:
+  - HISTORY
+  - https://www.history.com/this-day-in-history/january-21/king-louis-xvi-executed
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Luis_XVI_(Callet).jpg/960px-Luis_XVI_(Callet).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Luis_XVI_(Callet).jpg
+  credito: Antoine-François Callet · Dominio público · Wikimedia Commons
+- dia: 21
+  anio: 1924
+  titulo: Muere Lenin, fundador del Estado soviético
+  pais: Unión Soviética
+  texto: Vladímir Ilich Lenin murió en Gorki, cerca de Moscú, a los 53 años, tras una serie de derrames cerebrales. Su desaparición abrió una lucha por el poder dentro del Partido Comunista de la que saldría vencedor Iósif Stalin.
+  fuente:
+  - The Moscow Times
+  - https://www.themoscowtimes.com/2014/01/21/today-in-history-jan-21
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Lenin_in_1920_(cropped).jpg/960px-Lenin_in_1920_(cropped).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 22
+  anio: 1932
+  titulo: Comienza el levantamiento campesino e indígena en el occidente de El Salvador
+  pais: El Salvador
+  texto: Campesinos e indígenas se alzaron en varios pueblos del occidente salvadoreño en protesta por el despojo de tierras y un presunto fraude electoral. La represión ordenada por el general Maximiliano Hernández Martínez derivó en una matanza de miles de personas, conocida como La Matanza de 1932.
+  fuente:
+  - Diario El Mundo
+  - https://diario.elmundo.sv/politica/tutela-legal-recuerda-la-masacre-indigena-de-1932-en-el-salvador
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/a/ac/El_asesinato_en_masa_de_ind%C3%ADgenas_consolid%C3%B3_a_los_militares_en_el_gobierno,_abriendo_un_per%C3%ADodo_de_5_d%C3%A9cadas_de_dictadura_militar,_que_ser%C3%ADa_el_m%C3%A1s_largo_cap%C3%ADtulo_ininterrumpido_de_control_militar_en_Latinoam%C3%A9rica.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:El_asesinato_en_masa_de_ind%C3%ADgenas_consolid%C3%B3_a_los_militares_en_el_gobierno,_abriendo_un_per%C3%ADodo_de_5_d%C3%A9cadas_de_dictadura_militar,_que_ser%C3%ADa_el_m%C3%A1s_largo_cap%C3%ADtulo_ininterrumpido_de_control_militar_en_Latinoam%C3%A9rica.jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 22
+  anio: 2006
+  titulo: Evo Morales asume la presidencia de Bolivia
+  pais: Bolivia
+  texto: Evo Morales juró como presidente tras ganar las elecciones de diciembre de 2005 con cerca del 54 % de los votos, convirtiéndose en el primer mandatario de origen indígena del país. Gobernó hasta su renuncia en noviembre de 2019.
+  fuente:
+  - Los Tiempos
+  - https://www.lostiempos.com/node/482658
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Evo_Morales_Ayma_(cropped_3).jpg/960px-Evo_Morales_Ayma_(cropped_3).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Evo_Morales_Ayma_(cropped_3).jpg
+  credito: EneasMx · CC BY-SA 4.0 · Wikimedia Commons
+- dia: 23
+  anio: 1958
+  titulo: Cae la dictadura de Marcos Pérez Jiménez
+  pais: Venezuela
+  texto: Tras semanas de protestas y presión militar, el general Marcos Pérez Jiménez huyó de madrugada en el avión presidencial conocido como la Vaca Sagrada rumbo a República Dominicana. Una junta encabezada por el almirante Wolfgang Larrazábal asumió el poder y abrió paso a elecciones.
+  fuente:
+  - BBC News Mundo
+  - https://www.24horas.cl/internacional/noticias-bbc/las-ultimas-horas-en-el-poder-de-marcos-perez-jimenez-el-general
+  video: eddNMTpPSQ8
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/23_de_Enero_de_1958.png/960px-23_de_Enero_de_1958.png
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:23_de_Enero_de_1958.png
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 23
+  anio: 1989
+  titulo: Ataque al cuartel de La Tablada
+  pais: Argentina
+  texto: Militantes del Movimiento Todos por la Patria, liderados por Enrique Gorriarán Merlo, intentaron tomar el Regimiento de Infantería Mecanizado 3 en La Tablada. Los combates con el Ejército duraron más de un día y dejaron decenas de muertos, en uno de los episodios más violentos de la democracia argentina.
+  fuente:
+  - La Nación
+  - https://www.lanacion.com.ar/politica/el-ataque-al-cuartel-de-la-tablada-la-ultima-aventura-guerrillera-en-democracia-nid23012024/
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/9/96/Combate_de_la_Tablada_tanque.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Combate_de_la_Tablada_tanque.jpg
+  credito: Archivo Clarín · Dominio público · Wikimedia Commons
+- dia: 23
+  anio: 2019
+  titulo: Juan Guaidó se juramenta como presidente encargado de Venezuela
+  pais: Venezuela
+  texto: El presidente de la Asamblea Nacional, Juan Guaidó, se juramentó como presidente encargado ante una multitud en Caracas, desconociendo el nuevo mandato de Nicolás Maduro. Estados Unidos y varios gobiernos de la región lo reconocieron ese mismo día.
+  fuente:
+  - NPR
+  - https://www.npr.org/2019/01/23/687643405/anti-maduro-protesters-march-in-cities-across-venezuela
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Juan_Guaid%C3%B3_2019_portrait.jpg/960px-Juan_Guaid%C3%B3_2019_portrait.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Juan_Guaid%C3%B3_2019_portrait.jpg
+  credito: Leo Alvarez · CC BY-SA 4.0 · Wikimedia Commons
+- dia: 24
+  anio: 1977
+  titulo: 'Matanza de Atocha: asesinados cinco abogados laboralistas en Madrid'
+  pais: España
+  texto: Pistoleros de extrema derecha irrumpieron en un despacho de abogados laboralistas vinculados a Comisiones Obreras y al PCE en la calle Atocha 55 y mataron a cinco personas. El crimen, en plena Transición, provocó una multitudinaria y pacífica respuesta ciudadana.
+  fuente:
+  - Público
+  - https://www.publico.es/politica/matanza-atocha-crimen-plena-transicion.html
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Monumento_a_los_Abogados_de_Atocha,_Madrid,_Espa%C3%B1a,_2015.jpg/960px-Monumento_a_los_Abogados_de_Atocha,_Madrid,_Espa%C3%B1a,_2015.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Monumento_a_los_Abogados_de_Atocha,_Madrid,_Espa%C3%B1a,_2015.jpg
+  credito: Benjamín Núñez González · CC BY-SA 4.0 · Wikimedia Commons
+- dia: 24
+  anio: 2018
+  titulo: Tribunal de apelación confirma la condena de Lula da Silva
+  pais: Brasil
+  texto: Los tres jueces del Tribunal Regional Federal de la 4.ª Región, en Porto Alegre, confirmaron por unanimidad la condena del expresidente Luiz Inácio Lula da Silva en el caso del tríplex y elevaron la pena a 12 años y un mes. La condena fue anulada años después por el Supremo Tribunal Federal.
+  fuente:
+  - Sul21
+  - https://sul21.com.br/julgamento-lula/2018/01/trf4-mantem-condenacao-de-lula-por-unanimidade-e-aumenta-pena-para-12-anos-e-um-mes/
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(estreita).jpg/960px-Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(estreita).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(estreita).jpg
+  credito: Palácio do Planalto · CC BY 2.0 · Wikimedia Commons
+- dia: 25
+  anio: 1999
+  titulo: Un terremoto devasta Armenia y el Eje Cafetero
+  pais: Colombia
+  texto: Un sismo de magnitud 6,2 sacudió el Eje Cafetero a las 13:19 y destruyó gran parte de la ciudad de Armenia, en el Quindío. Según el Servicio Geológico Colombiano, dejó 1.185 muertos y más de 8.500 heridos.
+  fuente:
+  - Servicio Geológico Colombiano
+  - https://srvags.sgc.gov.co/PortalWeb/Infografias-sismos-historicos/15-Infografia-sismo-1999-01-25-Eje-Cafetero.pdf
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: ''
+  imagen_pagina: ''
+  credito: ''
+- dia: 25
+  anio: 2011
+  titulo: Comienzan las protestas que derrocarán a Hosni Mubarak
+  pais: Egipto
+  texto: Miles de egipcios salieron a las calles de El Cairo y otras ciudades, inspirados por la revuelta de Túnez, para exigir el fin de casi 30 años de gobierno de Hosni Mubarak. Tras 18 días de movilizaciones centradas en la plaza Tahrir, Mubarak dimitió el 11 de febrero.
+  fuente:
+  - Al Jazeera
+  - https://www.aljazeera.com/news/2023/1/25/what-happened-during-egypts-january-25-revolution
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Tahrir_Square_during_8_February_2011.jpg/960px-Tahrir_Square_during_8_February_2011.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Tahrir_Square_during_8_February_2011.jpg
+  credito: Mona · CC BY 2.0 · Wikimedia Commons
+- dia: 26
+  anio: 1813
+  titulo: Nace Juan Pablo Duarte, fundador de la República Dominicana
+  pais: República Dominicana
+  texto: Juan Pablo Duarte nació en Santo Domingo y fue el ideólogo de la independencia dominicana y fundador de la sociedad secreta La Trinitaria. Junto a Francisco del Rosario Sánchez y Matías Ramón Mella es considerado padre de la patria.
+  fuente:
+  - Diario Libre
+  - https://www.diariolibre.com/actualidad/duarte-visionario-fundador-de-la-republica-dominicana-ML11921872
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/a/a7/Juan_pablo_duarte_diez.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Juan_pablo_duarte_diez.jpg
+  credito: Abelardo Rodríguez Urdaneta · Dominio público · Wikimedia Commons
+- dia: 26
+  anio: 1983
+  titulo: 'Masacre de Uchuraccay: asesinados ocho periodistas en Ayacucho'
+  pais: Perú
+  texto: Ocho periodistas, su guía y un comunero fueron asesinados en la comunidad andina de Uchuraccay, en pleno conflicto con Sendero Luminoso. Según la Comisión de la Verdad y Reconciliación, los comuneros los confundieron con terroristas.
+  fuente:
+  - El Peruano
+  - https://elperuano.pe/noticia/287912--uchuraccay-hoy-se-cumplen-43-anos-de-la-muerte-de-los-periodistas-martires
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Monumento_a_los_m%C3%A1rtires_de_Uchuraccay_(3).jpg/960px-Monumento_a_los_m%C3%A1rtires_de_Uchuraccay_(3).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Monumento_a_los_m%C3%A1rtires_de_Uchuraccay_(3).jpg
+  credito: Mayimbú · CC BY-SA 4.0 · Wikimedia Commons
+- dia: 27
+  anio: 1945
+  titulo: El Ejército Rojo libera el campo de Auschwitz
+  pais: Polonia
+  texto: Tropas soviéticas entraron en el complejo de Auschwitz y liberaron a unos 7.000 prisioneros, la mayoría enfermos o moribundos. En ese campo los nazis asesinaron a cerca de 1,1 millones de personas; la fecha es hoy el Día Internacional en Memoria de las Víctimas del Holocausto.
+  fuente:
+  - United States Holocaust Memorial Museum
+  - https://encyclopedia.ushmm.org/content/en/timeline-event/soviet-forces-liberate-auschwitz
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/9/97/Auschwitz_Liberated_January_1945.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Auschwitz_Liberated_January_1945.jpg
+  credito: Ejército Rojo · Dominio público · Wikimedia Commons
+- dia: 27
+  anio: 2022
+  titulo: Xiomara Castro asume como primera presidenta de Honduras
+  pais: Honduras
+  texto: Xiomara Castro, del partido Libre, juró en el Estadio Nacional de Tegucigalpa como la primera mujer en ocupar la presidencia de Honduras. Había ganado las elecciones de noviembre de 2021 con más del 50 % de los votos.
+  fuente:
+  - La Nación
+  - https://www.lanacion.com.ar/el-mundo/con-la-presencia-de-cristina-kirchner-asume-xiomara-castro-como-la-primera-presidenta-de-honduras-nid27012022/
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Xiomara_Castro_2023.jpg/960px-Xiomara_Castro_2023.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Xiomara_Castro_2023.jpg
+  credito: Presidencia de Colombia · Dominio público · Wikimedia Commons
+- dia: 28
+  anio: 1853
+  titulo: Nace José Martí en La Habana
+  pais: Cuba
+  texto: José Martí nació en una modesta casa de la calle Paula, en La Habana, hijo de inmigrantes españoles. Escritor, periodista y político, fundó el Partido Revolucionario Cubano, organizó la guerra de independencia de 1895 y murió en combate en Dos Ríos.
+  fuente:
+  - Real Academia de la Historia
+  - https://dbe.rah.es/biografias/13497/jose-marti
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/f/f4/Jos%C3%A9_Mart%C3%AD_retrato_hecho_en_M%C3%A9xico_1875.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mart%C3%AD_retrato_hecho_en_M%C3%A9xico_1875.jpg
+  credito: Secretaría de Instrucción Pública de Cuba · CC0 · Wikimedia Commons
+- dia: 28
+  anio: 1912
+  titulo: Asesinan en Quito al expresidente Eloy Alfaro
+  pais: Ecuador
+  texto: Una turba sacó de la cárcel al líder liberal Eloy Alfaro y a varios de sus colaboradores, los mató y arrastró sus cuerpos hasta el parque El Ejido, donde fueron quemados. El episodio pasó a la historia como la Hoguera Bárbara.
+  fuente:
+  - El Universo
+  - https://www.eluniverso.com/2010/01/28/1/1445/asesinato-eloy-alfaro-delgado.html
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/8/8f/Eloy_Alfaro2.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Eloy_Alfaro2.jpg
+  credito: Autor desconocido · Dominio público · Wikimedia Commons
+- dia: 28
+  anio: 1986
+  titulo: El transbordador Challenger estalla tras el despegue
+  pais: Estados Unidos
+  texto: El transbordador espacial Challenger se desintegró 73 segundos después de despegar de Cabo Cañaveral y murieron sus siete tripulantes, entre ellos la maestra Christa McAuliffe. El fallo de una junta en un cohete propulsor fue la causa del accidente.
+  fuente:
+  - Scientific American
+  - https://www.scientificamerican.com/article/challenger-disaster-30-years-ago-shocked-the-world-changed-nasa/
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Challenger_explosion.jpg/960px-Challenger_explosion.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg
+  credito: NASA / Kennedy Space Center · Dominio público · Wikimedia Commons
+- dia: 29
+  anio: 2001
+  titulo: El juez Juan Guzmán procesa a Pinochet por la Caravana de la Muerte
+  pais: Chile
+  texto: El ministro Juan Guzmán Tapia rechazó los argumentos de salud de la defensa y sometió a proceso a Augusto Pinochet por 57 homicidios y 18 secuestros atribuidos a la Caravana de la Muerte, ordenando su arresto domiciliario. Pinochet murió en 2006 sin ser condenado.
+  fuente:
+  - Emol
+  - https://www.emol.com/noticias/nacional/detalle/detallenoticias.asp?idnoticia=166343
+  video: Zg0cx4LRHMU
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Augusto_Pinochet_foto_oficial_(3x4_cropped).jpg/960px-Augusto_Pinochet_foto_oficial_(3x4_cropped).jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Augusto_Pinochet_foto_oficial_(3x4_cropped).jpg
+  credito: Ministerio de Relaciones Exteriores de Chile · CC BY 2.0 cl · Wikimedia Commons
+- dia: 29
+  anio: 1942
+  titulo: Perú y Ecuador firman el Protocolo de Río de Janeiro
+  pais: Perú / Ecuador
+  texto: Tras la guerra de 1941, los cancilleres de Perú y Ecuador firmaron en Río de Janeiro el Protocolo de Paz, Amistad y Límites, con Argentina, Brasil, Chile y Estados Unidos como garantes. La disputa fronteriza no quedó cerrada del todo hasta el Acta de Brasilia de 1998.
+  fuente:
+  - El Comercio (Ecuador)
+  - https://www.elcomercio.com/tendencias/rio-janeiro-brasilia-camino-paz
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: https://upload.wikimedia.org/wikipedia/commons/d/d0/Protocolo_de_R%C3%ADo.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Protocolo_de_R%C3%ADo.jpg
+  credito: Reproducción fotográfica · Dominio público · Wikimedia Commons
+- dia: 30
+  anio: 1948
+  titulo: Asesinan a Mahatma Gandhi en Nueva Delhi
+  pais: India
+  texto: Mohandas Gandhi, líder del movimiento de independencia de la India, fue asesinado a tiros por el nacionalista hindú Nathuram Godse cuando se dirigía a una reunión de oración. Tenía 78 años.
+  fuente:
+  - HISTORY
+  - https://www.history.com/this-day-in-history/january-30/gandhi-assassinated
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi,_studio,_1931.jpg/960px-Mahatma-Gandhi,_studio,_1931.jpg
+  imagen_pagina: https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg
+  credito: Elliott & Fry · Dominio público · Wikimedia Commons
+- dia: 30
+  anio: 1933
+  titulo: Hitler es nombrado canciller de Alemania
+  pais: Alemania
+  texto: El presidente Paul von Hindenburg nombró canciller a Adolf Hitler, líder del Partido Nazi, tras un acuerdo con políticos conservadores que creían poder controlarlo. En pocos meses Hitler desmontó la democracia de Weimar e instauró una dictadura.
+  fuente:
+  - United States Holocaust Memorial Museum
+  - https://encyclopedia.ushmm.org/content/es/article/hitler-comes-to-power
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: ''
+  imagen_pagina: ''
+  credito: ''
+- dia: 31
+  anio: 1980
+  titulo: Quema de la Embajada de España en Guatemala
+  pais: Guatemala
+  texto: Campesinos indígenas y estudiantes ocuparon la embajada española para denunciar la represión en El Quiché; el asalto de la policía terminó en un incendio con 37 muertos. Entre ellos estaba Vicente Menchú, padre de la futura Nobel de la Paz Rigoberta Menchú.
+  fuente:
+  - Ministerio de Asuntos Exteriores de España
+  - https://www.exteriores.gob.es/es/Comunicacion/Comunicados/Paginas/2020_COMUNICADOS/20200131_COMU008.aspx
+  video: ''
+  articulo: ''
+  destacada: true
+  imagen: ''
+  imagen_pagina: ''
+  credito: ''
+- dia: 31
+  anio: 1962
+  titulo: La OEA excluye a Cuba del sistema interamericano
+  pais: Uruguay / Cuba
+  texto: En la Octava Reunión de Consulta de Cancilleres, celebrada en Punta del Este, la OEA aprobó excluir al gobierno de Cuba por su alineamiento con el bloque comunista. La suspensión se mantuvo formalmente hasta 2009.
+  fuente:
+  - Montevideo Portal
+  - https://www.montevideo.com.uy/Noticias/La-expulsion-de-Cuba-en-Punta-del-Este-uc267404
+  video: ''
+  articulo: ''
+  destacada: false
+  imagen: ''
+  imagen_pagina: ''
+  credito: ''
